@@ -1,0 +1,7 @@
+social_network
+*.o
+*.exe
+*.out
+__pycache__/
+.DS_Store
+

@@ -1,0 +1,13 @@
+1. I used mkdir hw2 to create the new folder and cp user.h user.cpp network.h network.cpp social_network.cpp hw2/ to copy my files into it.
+
+2. No, because breadth-first-search guarantees the shortest path in an unweighted graph, while depth-first-search explores deeply without ensuring the shortest route.
+
+3. Yes, the groups problem can be solved with BFS because both BFS and DFS can traverse all reachable vertices from a starting node.
+
+4. Yes, suggestFriends can be solved without BFS or DFS since it only depends on checking mutual friends directly using set intersections.
+
+5. The runtime of my shortestPath implementation is O(n + m), since each vertex and edge is visited at most once during the BFS.
+
+6. The runtime of my groups implementation is also O(n + m), because it performs a BFS or DFS traversal for each unvisited vertex.
+
+7. About 7 hours
